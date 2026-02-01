@@ -1,0 +1,22 @@
+.app {
+  height: 100vh;
+  width:100vw;
+  overflow-y: auto; 
+  overflow-x: hidden;
+}
+
+body {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  
+}
+.welcome-dashboard-wrapper {
+  height: calc(100vh - 60px); /* Adjust for Navbar height */
+  width: 100vw;
+  transition: filter 0.3s ease; /* Smooth blur transition */
+}
+
+.welcome-dashboard-wrapper.blurred {
+  filter: blur(5px); /* Blur effect when dialog is open */
+}

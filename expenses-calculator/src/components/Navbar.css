@@ -1,0 +1,71 @@
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #077b88;
+  padding: 1rem 2rem;
+}
+
+.navbar-left {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.brand-btn {
+  background: none;
+  border: none;
+  color: white;
+  font-size: 1.5rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+
+.brand-btn:hover {
+  transform: scale(1.05);
+}
+
+.chart-icon {
+  color: white;
+  font-size: 1.5rem;
+  transition: transform 0.3s ease;
+}
+
+.navbar-left:hover .chart-icon {
+  animation: barAnimation 0.5s infinite alternate;
+}
+
+@keyframes barAnimation {
+  0% { transform: translateY(0); }
+  100% { transform: translateY(-3px); }
+}
+
+.navbar-right {
+  display: flex;
+  gap: 1rem;
+}
+
+.nav-btn {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  background: none;
+  border: none;
+  color: white;
+  font-size: 1rem;
+  font-weight: 300;
+  padding: 0.5rem 1rem;
+  cursor: pointer;
+  border-radius: 1rem;
+  transition: all 0.2s ease;
+}
+
+.nav-btn:hover {
+  background-color: #055f69;
+  transform: scale(1.05);
+}
+
+.nav-icon {
+  font-size: 1.2rem;
+}

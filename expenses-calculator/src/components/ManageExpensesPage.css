@@ -1,0 +1,343 @@
+.manage-expenses-page {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 20px;
+  background-color: #e1d2d2;
+  text-align: center;
+  width: 100vw;
+  min-height: calc(100vh - 60px);
+  color: #000000;
+  position: relative;
+  
+    
+  
+}
+
+.close-btn {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  padding: 0.5rem 1rem;
+  background-color: #3F2A2A;
+  color: #E6DADA;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.close-btn:hover {
+  background-color: #5C3F3F;
+}
+
+.page-title {
+  font-size: 2.5rem;
+  font-family: "Bona Nova SC", serif;
+  font-weight: 700;
+  font-style: normal;
+  margin-bottom: 2rem;
+}
+
+.income-savings-container {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  margin-bottom: 2rem;
+  flex-wrap: wrap;
+}
+
+.expense-container {
+  width: 100%;
+  max-width: 600px;
+  margin-bottom: 2rem;
+}
+
+.section-title {
+  font-size: 1.8rem;
+ opacity: 0.75;
+  font-family: "Bona Nova SC", serif;
+  font-weight: 700;
+  font-style: normal;
+  margin-bottom: 1.5rem;
+}
+
+.expense-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 1rem;
+  flex-wrap: wrap;
+}
+
+.input-group1 {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  min-width: 200px;
+}
+
+.input-group1 label {
+  font-size: 15px;
+  /* font-weight: 300; */
+  font-family: "Arvo", serif;
+  font-weight: 300;
+  font-style: normal;
+  margin-bottom: 0.5rem;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+/* Updated input background color */
+.input-group1 input,
+.input-group1 select,
+.input-group1 textarea {
+  padding: 0.75rem;
+  border: 2px solid #6bb6bc;
+  border-radius: 4px;
+  background-color: #f0f0f0; /* New background color */
+  color: #000000;
+  font-size: 1rem;
+  font-family: 'Montserrat', sans-serif;
+  transition: border-color 0.3s ease;
+}
+
+.input-group1 input:focus,
+.input-group1 select:focus,
+.input-group1 textarea:focus {
+  outline: none;
+  border-color: #3F2A2A;
+}
+
+.note-group textarea {
+  resize: vertical;
+  min-height: 80px;
+}
+
+/* Container for Add Expense and Submit buttons */
+.expense-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 1rem; /* Space between buttons */
+  margin-top: 1rem;
+ 
+    flex-wrap: nowrap; /* Prevents buttons from stacking */
+  
+}
+
+/* Common button styles */
+.add-expense-btn,
+.submit-expense-btn ,
+.submit-btn{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  padding: 0.75rem 1.5rem;
+  border-radius: 4px;
+  font-size: 1rem;
+  font-weight: 300;
+  font-family: 'Montserrat', sans-serif;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.3s ease;
+  white-space: nowrap; 
+}
+
+/* Add Expense button */
+.add-expense-btn,
+.submit-btn {
+  background-color: #3F2A2A;
+  color: #E6DADA;
+  border: 2px solid #5C3F3F;
+}
+.submit-btn{
+  /* margin-left:300px; */
+  margin-top:10px;
+}
+
+.add-expense-btn:hover {
+  background-color: #5C3F3F;
+  transform: scale(1.05);
+}
+
+/* Submit button */
+.submit-expense-btn {
+  background-color: #2A5F3F;
+  color: #E6DADA;
+  border: 2px solid #3F7C5C;
+}
+
+.submit-expense-btn:hover {
+  background-color: #310b0a;
+  transform: scale(1.05);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .income-savings-container,
+  .expense-row {
+    flex-direction: column;
+    align-items: center;
+  }
+  .input-group1 {
+    width: 100%;
+    max-width: 300px;
+  }
+  .page-title {
+    font-size: 2rem;
+  }
+  .section-title {
+    font-size: 1.5rem;
+  }
+  .expense-buttons {
+    flex-direction: column;
+    align-items: center;
+  }
+}
+/* ManageExpensesPage.css */
+
+/* ... (keep all existing styles) ... */
+
+/* Add these new styles at the bottom */
+.expenses-list {
+  margin-top: 2rem;
+  width: 100%;
+  max-width: 800px;
+}
+
+.expenses-table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: #f0f0f0;
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.expenses-table th,
+.expenses-table td {
+  padding: 0.75rem;
+  text-align: left;
+  border-bottom: 1px solid #6bb6bc;
+  font-family: "Oregano", cursive;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.expenses-table th {
+  background-color: #3F2A2A;
+  color: #E6DADA;
+  font-weight: 300;
+}
+
+.expenses-table tr:nth-child(even) {
+  background-color: #e6e6e6;
+}
+
+.expenses-table tr:hover {
+  background-color: #dcdcdc;
+}
+.submit-btn {
+  background-color: #2A5F3F;
+  color: white;
+  border: 2px solid #3F7C5C;
+  padding: 0.75rem 1.5rem;
+  border-radius: 4px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.3s ease;
+  margin-top: 10px;
+}
+
+.submit-btn:hover {
+  background-color: #1F4A2F;
+  transform: scale(1.05);
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .expenses-table {
+    font-size: 0.9rem;
+  }
+  
+  .expenses-table th,
+  .expenses-table td {
+    padding: 0.5rem;
+  }
+}
+.manage-expenses-page {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 20px;
+  background-color: #e1d2d2;
+  text-align: center;
+  width: 100vw;
+  min-height: calc(100vh - 60px);
+  color: #000000;
+  position: relative;
+}
+
+.content-wrapper {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  width: 100%;
+  max-width: 1200px;
+  flex-wrap: wrap;
+}
+
+.expense-form {
+  flex: 1;
+  max-width: 600px;
+}
+
+.expenses-sidebar {
+  flex: 1;
+  max-width: 500px;
+  height:600px;
+  background-color: #f0f0f0;
+  padding: 1rem;
+  border-radius: 4px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
+  overflow:scroll;
+}
+
+.expenses-table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: #fff;
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.expenses-table th,
+.expenses-table td {
+  padding: 0.75rem;
+  text-align: left;
+  border-bottom: 1px solid #6bb6bc;
+  font-family: "Oregano", cursive;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.expenses-table th {
+  background-color: #3F2A2A;
+  color: #E6DADA;
+  font-weight: 300;
+}
+
+.expenses-table tr:nth-child(even) {
+  background-color: #e6e6e6;
+}
+
+.expenses-table tr:hover {
+  background-color: #dcdcdc;
+}
+.col-width{
+  width:100px;
+}
+.date{
+  font-size:small
+}
+/* Responsive Design */

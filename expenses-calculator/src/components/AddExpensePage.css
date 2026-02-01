@@ -1,0 +1,131 @@
+.add-expense-page {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+    background-color: #1A0F0F; /* Matches DashboardPage */
+    text-align: center;
+    width: 100vw;
+    min-height: calc(100vh - 60px); /* Matches DashboardPage */
+    color: #E6DADA;
+  }
+  
+  .page-title {
+    font-size: 2.5rem;
+    font-weight: 300;
+    font-family: 'Montserrat', sans-serif;
+    margin-bottom: 2rem;
+    text-shadow: 2px 2px 6px rgba(0, 0, 0, 0.7);
+  }
+  
+  .income-savings-container {
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+    margin-bottom: 2rem;
+    flex-wrap: wrap;
+  }
+  
+  .expense-container {
+    width: 100%;
+    max-width: 600px; /* Limit width for better readability */
+    margin-bottom: 2rem;
+  }
+  
+  .section-title {
+    font-size: 1.8rem;
+    font-weight: 300;
+    font-family: 'Montserrat', sans-serif;
+    margin-bottom: 1.5rem;
+    text-shadow: 2px 2px 6px rgba(0, 0, 0, 0.7);
+  }
+  
+  .expense-row {
+    display: flex;
+    justify-content: space-between;
+    gap: 1rem;
+    margin-bottom: 1rem;
+    flex-wrap: wrap;
+  }
+  
+  .input-group {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    min-width: 200px; /* Ensure inputs don’t get too narrow */
+  }
+  
+  .input-group label {
+    font-size: 1rem;
+    font-weight: 300;
+    font-family: 'Montserrat', sans-serif;
+    margin-bottom: 0.5rem;
+    color: #E6DADA;
+  }
+  
+  .input-group input,
+  .input-group textarea {
+    padding: 0.75rem;
+    border: 2px solid #5C3F3F;
+    border-radius: 4px;
+    background-color: #3F2A2A;
+    color: #E6DADA;
+    font-size: 1rem;
+    font-family: 'Montserrat', sans-serif;
+    transition: border-color 0.3s ease;
+  }
+  
+  .input-group input:focus,
+  .input-group textarea:focus {
+    outline: none;
+    border-color: #E6DADA;
+  }
+  
+  .note-group textarea {
+    resize: vertical;
+    min-height: 80px;
+  }
+  
+  .add-expense-btn {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.75rem 1.5rem;
+    background-color: #3F2A2A;
+    color: #E6DADA;
+    border: 2px solid #5C3F3F;
+    border-radius: 4px;
+    font-size: 1rem;
+    font-weight: 300;
+    font-family: 'Montserrat', sans-serif;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+  }
+  
+  .add-expense-btn:hover {
+    background-color: #5C3F3F;
+    transform: scale(1.05);
+  }
+  
+  .add-icon {
+    font-size: 1.2rem;
+  }
+  
+  /* Responsive Design */
+  @media (max-width: 768px) {
+    .income-savings-container,
+    .expense-row {
+      flex-direction: column;
+      align-items: center;
+    }
+    .input-group {
+      width: 100%;
+      max-width: 300px;
+    }
+    .page-title {
+      font-size: 2rem;
+    }
+    .section-title {
+      font-size: 1.5rem;
+    }
+  }

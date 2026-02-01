@@ -1,0 +1,234 @@
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:wght@300&display=swap");
+
+:root {
+  --primary: #ffffff;
+  --primary-dark: #e0e0e0;
+  --light: #f5f5f5;
+  --dark: #333333;
+}
+
+
+* { 
+  margin: 0; 
+  padding: 0; 
+  box-sizing: border-box; 
+  font-family: "Montserrat", sans-serif; 
+  font-weight: 300; 
+}
+
+.login-container {
+  display: flex;
+  width: 450px;
+  height: 550px;
+  background-color: var(--primary);
+  border-radius: 15px;
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+body {
+  background:linear-gradient(to right ,rgb(121, 7, 77),rgb(7, 7, 126));
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+
+
+.login-container {
+  display: flex;
+  width: 450px;
+  height: 550px;
+  background-color: var(--primary);
+  border-radius: 15px;
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+
+
+.login-form {
+  /* width:450px; */
+  flex: 1;
+  padding: 40px 25px;
+  display: flex;
+  flex-direction: column;
+  flex-wrap: wrap;
+  position: relative; /* For positioning the close button */
+}
+#login-form{
+  width: 250px;
+}
+.close-btn {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: var(--dark);
+  padding: 5px;
+  transition: color 0.3s ease;
+}
+
+.close-btn:hover {
+  background-color: rgb(233, 229, 229);
+  border-radius: 50%;
+}
+
+.login-form .heading {
+  font-size: 25px;
+  margin-left: auto;
+  margin-right: auto;
+  font-weight: bold;
+  font-family: "Quintessential", serif;
+  font-style: normal;
+  color: black;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.form-group { 
+  position: relative; 
+  margin-bottom: 20px; 
+  width:140%;
+}
+
+
+.form-group label {
+  display: block;
+  font-size: 18px;
+  color: var(--dark);
+  margin-bottom: 6px;
+  margin-left: 50px;
+  font-family: "Homenaje", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.form-group input {
+  width: 100%; /* Makes all inputs fill the container */
+  max-width: 400px; /* Ensures a uniform max width */
+  padding: 12px;
+  border: 2px solid var(--primary-dark);
+  border-radius: 10px;
+  font-size: 14px;
+  transition: all 0.3s ease;
+  background-color: var(--light);
+  color: var(--dark);
+  display: block; /* Ensures full width */
+  margin: 0 auto; /* Centers input fields */
+}
+
+#password {
+  width: 100%; /* Matches other input fields */
+  max-width: 400px; 
+}
+
+
+.form-group input:focus {
+  outline: none;
+  border: 1px solid black;
+  box-shadow: 0 0 3px grey;
+}
+
+.toggle-password {
+  position: absolute;
+  /* right: 3px; */
+  left:300px;
+  opacity: 0.5;
+  top: 50%;
+  transform: translateY(20%);
+  cursor: pointer;
+  font-size: 16px;
+  color: var(--dark);
+}
+
+.login-btn {
+  background-color: rgb(122, 122, 165);
+  color: var(--dark);
+  border: none;
+  padding: 12px;
+  border-radius: 10px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  margin-bottom: 15px;
+  margin-left:170px;
+  margin-right: auto;
+  display: block;
+}
+
+.login-btn:hover {
+  background-color: var(--primary-dark);
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(224, 224, 224, 0.2);
+}
+#password{
+  width:335px;
+}
+.separator {
+  width:400px;
+  display: flex;
+  align-items: center;
+  margin: 15px 0;
+  color: var(--dark);
+  font-size: 15px;
+  justify-content: center;
+  /* margin-left:170px; */
+}
+
+.separator::before,
+.separator::after {
+  content: "";
+  flex: 1;
+  border-bottom: 1px solid var(--primary-dark);
+  max-width: 100px;
+}
+
+.separator::before { margin-right: 10px; }
+.separator::after { margin-left: 10px; }
+
+.social-login {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 15px;
+  margin-left:170px
+ 
+}
+
+.social-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100px;
+  height: 40px;
+  border-radius: 10px;
+  border: 2px solid var(--primary-dark);
+  background-color: var(--primary);
+  color: var(--dark);
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.social-btn:hover {
+  background-color: var(--primary-dark);
+  border-color: var(--primary-dark);
+}
+
+.social-btn img {
+  width: 20px;
+  height: 20px;
+  margin-right: 5px;
+}
